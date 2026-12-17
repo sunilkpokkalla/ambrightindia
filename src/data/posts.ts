@@ -14,9 +14,33 @@ export interface Post {
   /** Header illustration */
   image?: string
   body: string[]
+  cta?: {
+    label: string
+    href: string
+  }
 }
 
 export const POSTS: Post[] = [
+  {
+    path: '/blog/we-are-working-on-ambright-global',
+    image: '/images/heroes/partner.webp',
+    category: 'Blog',
+    title: 'AmBright Global Traders: Building India\'s Direct Export & Import Desk',
+    excerpt:
+      'We are building AmBright Global Traders — our Indian import and export division connecting certified Indian spices, rice, industrial hardware, minerals, and polymers with global buyers across 15+ countries. Visit ambrightglobal.com for full details.',
+    body: [
+      'We are building AmBright Global Traders — India\'s direct B2B export and import desk, operating as the official international trade division of AmBright Tech India Consulting Private Limited from Tirupati, Andhra Pradesh. Backed by full statutory registration (MCA CIN: U62020AP2025PTC121505, DGFT IEC: ABDCA8807A, and GSTIN/TRN: 372600120491TRN), AmBright Global connects India\'s certified grower clusters, foundries, mineral refineries, and manufacturing units directly with institutional buyers across 15+ countries.',
+      'At the heart of our export catalog is India\'s agricultural heritage. Through direct origin sourcing, AmBright Global supplies certified bulk spices, grains, and fruit concentrates — including ETO-free Malabar Black Pepper (MG-1, 550 g/L), high-curcumin Salem & Erode Turmeric Fingers (3.5%+ curcumin), Guntur Dry Red Chilli (S17 Teja, 334/Sannam, and Byadgi), Alleppey Green Cardamom (8mm Bold), 1121 Steam & Sella Basmati Rice alongside Nellore Sona Masoori Non-Basmati Rice, and Chittoor Totapuri & Alphonso Mango Pulp and Concentrate.',
+      'Beyond agro-commodities, our import-export desk spans three major industrial verticals engineered to international standards. In engineering hardware, we supply EN 1171 / AWWA C515 Ductile Iron GGG-50 gate, check, and butterfly valves (DN50–DN600), EN 10204 3.1 certified grey and ductile iron foundry castings, CNC machined flanges, and high-tensile fasteners. In industrial minerals and processed ores, we handle API 13A / OCMA activated sodium bentonite, 99.5%+ SiO2 high-purity silica quartz, calcined kaolin clay, and barytes. And in specialty polymers and natural fibres, we trade virgin HDPE, LLDPE, and PP homopolymer and copolymer resins alongside ASTM D4355 jute geotextiles (500–760 GSM) and GOTS organic cotton yarn.',
+      'Seamless port execution is what turns sourcing into reliable supply. AmBright Global coordinates maritime dispatches across India\'s premier trade gateways — Chennai (INMAA), Krishnapatnam (INKRI), Nhava Sheva / JNPA (INNSA), Mundra (INMUN), Kandla (INIXY), Visakhapatnam (INVTZ), and Kolkata/Haldia (INCCU) — serving four primary global corridors: the Middle East & GCC (Jebel Ali, Dammam, Jeddah, Sohar, Hamad in 4–6 days with CEPA duty-free origin), Europe & UK (Rotterdam, Hamburg, Antwerp, Felixstowe with EU MRL & REACH compliance), North America (New York/New Jersey, Houston, Savannah, Los Angeles/Long Beach with US FDA Prior Notice & ASTM compliance), and ASEAN & Southeast Asia (Singapore, Port Klang, Ho Chi Minh/Haiphong, Laem Chabang with AIFTA Form A-I preferential access).',
+      'Every cross-border shipment is structured for institutional trust and transparency. We pair independent third-party pre-shipment inspections (SGS and Intertek) with strict ICC Incoterms® 2020 execution (FOB, CIF, and CFR) and FEMA-compliant banking through Axis Bank Ltd (AD Category-I, SWIFT: AXISINBB) supporting UCP 600 Letters of Credit at Sight, TT, CAD, and Escrow settlements. Led by CEO Sunil Pokkalla, Chief Finance Engineer Girija Bhagavantha, and Directors Venkatramana Pokkalla and Sudarshan Pokkalla, the desk is built to remove friction for both international importers and verified Indian suppliers.',
+      'Whether you are looking to source Indian commodities at scale, onboard as a verified Indian manufacturer or supplier, or explore our technical trade guides on Incoterms® 2020, UCP 600 Letters of Credit, and importing from India, visit ambrightglobal.com for complete product specifications, HS codes, and direct RFQ access — or reach our trade desk at trade@ambrightglobal.com and +91 99664 78845.',
+    ],
+    cta: {
+      label: 'Visit ambrightglobal.com',
+      href: 'https://ambrightglobal.com',
+    },
+  },
   {
     path: '/news/ambrighttech-llc-establishes-new-branch-office-in-mckinney-texas',
     image: '/images/heroes/city.webp',

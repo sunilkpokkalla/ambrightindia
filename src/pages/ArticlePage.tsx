@@ -56,6 +56,22 @@ export default function ArticlePage({ post }: { post: Post }) {
                 {para}
               </p>
             ))}
+            {post.cta && (
+              <div className="pt-2">
+                <a
+                  href={post.cta.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="group inline-flex items-center gap-2 rounded-full bg-gray-900 px-5 py-2.5 text-[14px] font-medium text-white transition-colors duration-300 hover:bg-gray-800"
+                >
+                  {post.cta.label}
+                  <ArrowRight
+                    size={15}
+                    className="transition-transform duration-300 ease-in-out -rotate-45 group-hover:rotate-0"
+                  />
+                </a>
+              </div>
+            )}
           </div>
         </div>
       </article>
