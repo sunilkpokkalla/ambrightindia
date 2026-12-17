@@ -33,8 +33,12 @@ export default function AdminLogin() {
     <div className="flex min-h-screen items-center justify-center bg-[#EFEFEF] px-5">
       <div className="w-full max-w-[400px]">
         <div className="mb-8 text-center">
-          <div className="mx-auto mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-gray-900">
-            <img src="/images/logo-white.svg" alt="AmBrightTech" className="h-7 w-7" />
+          <div className="mx-auto mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-white shadow-sm ring-1 ring-gray-200">
+            <img
+              src="/images/ambright-mark.png"
+              alt="AmBright Tech"
+              className="h-8 w-8 object-contain"
+            />
           </div>
           <h1 className="text-[24px] font-semibold tracking-[-0.02em] text-gray-900">
             Admin Login

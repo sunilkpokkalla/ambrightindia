@@ -362,8 +362,15 @@ export default function AdminDashboard() {
       <header className="border-b border-gray-200 bg-white">
         <div className="mx-auto flex max-w-[1200px] items-center justify-between px-5 py-3 sm:px-8">
           <div className="flex items-center gap-3">
-            <Link to="/" className="flex h-8 w-8 items-center justify-center rounded-full bg-gray-900">
-              <img src="/images/logo-white.svg" alt="AmBrightTech" className="h-5 w-5" />
+            <Link
+              to="/"
+              className="flex h-8 w-8 items-center justify-center rounded-full bg-[#F4F7FB] ring-1 ring-gray-200"
+            >
+              <img
+                src="/images/ambright-mark.png"
+                alt="AmBright Tech"
+                className="h-5 w-5 object-contain"
+              />
             </Link>
             <span className="text-[14px] font-semibold text-gray-900">Admin</span>
           </div>

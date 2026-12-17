@@ -21,9 +21,11 @@ export default function Hero() {
         
         {/* Left Side - Main Headline */}
         <div className="max-w-[840px]">
-          <p className="mb-5 text-[13px] tracking-wide text-gray-900 sm:mb-8 sm:text-[14px]">
-            AmBrightTech LLC
-          </p>
+          <img
+            src="/images/ambright-logo.png"
+            alt="AmBright Tech"
+            className="mb-6 h-10 w-auto object-contain sm:mb-8 sm:h-12 lg:h-14"
+          />
           <h1 className="text-[clamp(1.75rem,7vw,4.2rem)] font-medium leading-[1.08] tracking-[-0.03em] text-gray-900 sm:text-[clamp(2.5rem,5vw,4.2rem)]">
             We deliver IT consulting
             <br className="hidden sm:block" />

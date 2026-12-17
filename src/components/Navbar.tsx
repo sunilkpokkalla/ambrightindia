@@ -142,9 +142,13 @@ export default function Navbar() {
           <div className="flex items-center gap-6">
             <Link
               to="/"
-              className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-gray-900 sm:h-10 sm:w-10"
+              className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#F4F7FB] ring-1 ring-gray-200/80 sm:h-10 sm:w-10"
             >
-              <img src="/images/logo-white.svg" alt="AmBrightTech" className="h-5 w-5 sm:h-6 sm:w-6" />
+              <img
+                src="/images/ambright-mark.png"
+                alt="AmBright Tech"
+                className="h-6 w-6 object-contain sm:h-7 sm:w-7"
+              />
             </Link>
             <div className="hidden items-center gap-5 md:flex">
               {MENU.map((group) => (

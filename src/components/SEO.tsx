@@ -10,7 +10,7 @@ interface SEOProps {
 const DEFAULT_TITLE = 'AmBrightTech LLC — IT Consulting & Workforce Solutions'
 const DEFAULT_DESCRIPTION =
   'AmBrightTech LLC is an IT consulting and staffing agency in McKinney, Texas, offering technology, architecture, cloud, devops, and data analytics solutions.'
-const DEFAULT_IMAGE = 'http://www.ambrighttech.com/images/mummum-logo.png' // using a generic logo for fallback
+const DEFAULT_IMAGE = 'http://www.ambrighttech.com/images/ambright-logo.png'
 
 export function SEO({
   title,

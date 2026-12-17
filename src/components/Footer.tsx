@@ -72,8 +72,12 @@ export default function Footer() {
         <div className="mb-12 flex flex-col gap-10 lg:flex-row lg:justify-between">
           <div className="max-w-[320px]">
             <Link to="/" className="flex items-center gap-3">
-              <span className="flex h-10 w-10 items-center justify-center rounded-full bg-gray-900">
-                <img src="/images/logo-white.svg" alt="AmBrightTech" className="h-6 w-6" />
+              <span className="flex h-10 w-10 items-center justify-center rounded-full bg-white ring-1 ring-gray-200">
+                <img
+                  src="/images/ambright-mark.png"
+                  alt="AmBright Tech"
+                  className="h-7 w-7 object-contain"
+                />
               </span>
               <span className="text-[15px] font-semibold text-gray-900">
                 AmBrightTech LLC
