@@ -147,3 +147,161 @@
 .ken-burns img {
   animation: ken-burns 20s ease-in-out infinite alternate;
 }
+
+/* ─── Hero Split-to-Align Logo Assembly Animation ─── */
+:root {
+  --logo-cycle: 8.4s;
+  --logo-spring-ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@supports (animation-timing-function: linear(0, 1)) {
+  :root {
+    --logo-spring-ease: linear(
+      0, 0.012, 0.048 2.4%, 0.19 5.5%, 0.74 15%, 0.945 21%,
+      1.032 27%, 1.058 32%, 1.046 38%, 1.015 47%, 0.996 57%,
+      0.994 67%, 1 82%, 1
+    );
+  }
+}
+
+@keyframes logo-piece-assemble {
+  0%, 8% {
+    opacity: 0.45;
+    transform: translate3d(var(--tx), var(--ty), 0) rotate(var(--rot)) scale(var(--sc));
+    animation-timing-function: var(--logo-spring-ease);
+  }
+  30%, 76% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) rotate(0deg) scale(1);
+    animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  92%, 100% {
+    opacity: 0.45;
+    transform: translate3d(var(--tx), var(--ty), 0) rotate(var(--rot)) scale(var(--sc));
+  }
+}
+
+@keyframes logo-tick-inward {
+  0%, 8% {
+    opacity: 0.25;
+    transform: translate3d(var(--tick-x, 0), var(--tick-y, 0), 0);
+    animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  30%, 76% {
+    opacity: 0.65;
+    transform: translate3d(0, 0, 0);
+    animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  92%, 100% {
+    opacity: 0.25;
+    transform: translate3d(var(--tick-x, 0), var(--tick-y, 0), 0);
+  }
+}
+
+.logo-tick-top    { --tick-x: 0px;   --tick-y: -10px; }
+.logo-tick-bottom { --tick-x: 0px;   --tick-y: 10px; }
+.logo-tick-left   { --tick-x: -10px; --tick-y: 0px; }
+.logo-tick-right  { --tick-x: 10px;  --tick-y: 0px; }
+
+@keyframes logo-orbit-spin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+@keyframes logo-lock-pulse {
+  0%, 26% {
+    opacity: 0;
+    transform: scale(0.86);
+  }
+  33% {
+    opacity: 0.55;
+    transform: scale(1.02);
+  }
+  48%, 100% {
+    opacity: 0;
+    transform: scale(1.22);
+  }
+}
+
+@keyframes logo-inner-breathe {
+  0%, 10% {
+    opacity: 0.22;
+    transform: scale(1.12);
+  }
+  30%, 76% {
+    opacity: 0.55;
+    transform: scale(1);
+  }
+  92%, 100% {
+    opacity: 0.22;
+    transform: scale(1.12);
+  }
+}
+
+@keyframes logo-core-glow-pulse {
+  0%, 12% {
+    opacity: 0.2;
+    transform: scale(0.75);
+  }
+  32%, 76% {
+    opacity: 0.9;
+    transform: scale(1);
+  }
+  92%, 100% {
+    opacity: 0.2;
+    transform: scale(0.75);
+  }
+}
+
+.logo-orbit-ring,
+.logo-inner-ring,
+.logo-lock-ring {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.logo-lock-ring {
+  opacity: 0;
+}
+
+/* Opt in to motion only when user has no reduced-motion preference */
+@media (prefers-reduced-motion: no-preference) {
+  .logo-split-piece {
+    will-change: transform, opacity;
+    animation-name: logo-piece-assemble;
+    animation-duration: var(--logo-cycle);
+    animation-delay: var(--delay, 0ms);
+    animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+    animation-iteration-count: infinite;
+    animation-fill-mode: both;
+  }
+
+  .logo-tick {
+    animation: logo-tick-inward var(--logo-cycle) ease-out infinite;
+  }
+
+  .logo-orbit-ring {
+    animation: logo-orbit-spin 34s linear infinite;
+  }
+
+  .logo-inner-ring {
+    animation: logo-inner-breathe var(--logo-cycle) ease-in-out infinite;
+  }
+
+  .logo-lock-ring {
+    animation: logo-lock-pulse var(--logo-cycle) ease-out infinite;
+  }
+
+  .logo-core-glow {
+    animation: logo-core-glow-pulse var(--logo-cycle) ease-in-out infinite;
+  }
+}
+
+.logo-assembly-root.is-paused .logo-split-piece,
+.logo-assembly-root.is-paused .logo-tick,
+.logo-assembly-root.is-paused .logo-orbit-ring,
+.logo-assembly-root.is-paused .logo-inner-ring,
+.logo-assembly-root.is-paused .logo-lock-ring,
+.logo-assembly-root.is-paused .logo-core-glow {
+  animation-play-state: paused;
+}

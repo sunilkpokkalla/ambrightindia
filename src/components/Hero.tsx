@@ -2,6 +2,7 @@ import Navbar from './Navbar'
 import ShaderBackdrop from './ShaderBackdrop'
 import PartnerIcon from './PartnerIcon'
 import RollButton from './RollButton'
+import HeroLogoAssembly from './HeroLogoAssembly'
 import { Network } from 'lucide-react'
 
 export default function Hero() {
@@ -60,18 +61,24 @@ export default function Hero() {
           </div>
         </div>
 
-        {/* Right Side - Innovation Blurb */}
-        <div className="max-w-[400px] rounded-2xl bg-white/30 p-6 backdrop-blur-xl border border-white/40 shadow-[0_8px_32px_rgba(0,0,0,0.04)] lg:mb-2">
-           <div className="mb-4 inline-flex items-center justify-center rounded-lg bg-white/50 p-2 shadow-sm border border-white/60">
-             <Network className="h-5 w-5 text-[#2563EB]" strokeWidth={1.5} />
-           </div>
-           <div className="mb-3 flex items-center gap-2">
-             <div className="h-2 w-2 rounded-full bg-[#2563EB] animate-pulse"></div>
-             <p className="text-[13px] font-bold uppercase tracking-wider text-gray-900">Innovation at our core</p>
-           </div>
-           <p className="text-[14px] text-gray-800 leading-[1.6]">
-             We don't just staff teams—we build the future. Through <strong>AmBrightTech Labs</strong>, we engineer our own in-house products, bringing real-world product development experience directly to your IT consulting engagements.
-           </p>
+        {/* Right Side - Split-to-Align Logo Animation + Innovation Blurb */}
+        <div className="flex w-full max-w-[400px] flex-col items-center gap-6 lg:mb-2 lg:items-end">
+          <div className="flex w-full justify-center">
+            <HeroLogoAssembly />
+          </div>
+
+          <div className="w-full rounded-2xl border border-white/40 bg-white/30 p-6 shadow-[0_8px_32px_rgba(0,0,0,0.04)] backdrop-blur-xl">
+             <div className="mb-4 inline-flex items-center justify-center rounded-lg border border-white/60 bg-white/50 p-2 shadow-sm">
+               <Network className="h-5 w-5 text-[#2563EB]" strokeWidth={1.5} />
+             </div>
+             <div className="mb-3 flex items-center gap-2">
+               <div className="h-2 w-2 animate-pulse rounded-full bg-[#2563EB]"></div>
+               <p className="text-[13px] font-bold uppercase tracking-wider text-gray-900">Innovation at our core</p>
+             </div>
+             <p className="text-[14px] leading-[1.6] text-gray-800">
+               We don't just staff teams—we build the future. Through <strong>AmBrightTech Labs</strong>, we engineer our own in-house products, bringing real-world product development experience directly to your IT consulting engagements.
+             </p>
+          </div>
         </div>
       </div>
     </section>
